@@ -13,6 +13,11 @@ public class Artifacts {
         this.isDangerous = isDangerous;
     }
 
+    @Override
+    public String toString(){
+        return name + " " + category + " " + discoverYear + " " + rarity + " " + isDangerous;
+    }
+
     public String getName() {
         return name;
     }

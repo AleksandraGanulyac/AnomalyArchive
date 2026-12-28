@@ -17,5 +17,9 @@ public class Main {
         artifactsList.add(new Artifacts("iasa", "yeue", 1800,2, true));
         artifactsList.add(new Artifacts("asdsd", "poiii", 1700,1, false));
         artifactsList.add(new Artifacts("mmnn", "iioop", 1600,1, true));
+
+        artifactsList.stream()
+                .filter(Artifacts -> Artifacts.getRarity() > 4)
+                .forEach(System.out::println);
     }
 }
