@@ -58,9 +58,6 @@ public class Artifacts {
         this.rarity = rarity;
     }
 
-    public void setIsDangerous(boolean isDangerous){
-        this.isDangerous = isDangerous;
-    }
 }
 
 
